@@ -1,0 +1,14 @@
+Smart Expense Tracker is a simple console-based Java application that helps users manage their daily expenses. Built using Java and JDBC, it allows users to add, view, update, and delete expense records stored in a database.
+Features:
+Add new expense records
+View all expenses
+Update existing expenses
+Delete expense entries
+Store data in a database using JDBC
+Generate expense summaries and reports
+User-friendly console interface
+Technologies Used:
+Java
+JDBC
+MySQL (or your database name)
+Object-Oriented Programming (OOP)
